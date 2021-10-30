@@ -7,4 +7,40 @@ Looking at the internal workings of the components
 * The barometer sensor has failed, but the temperature and humidity sensors still work. I will use a BMP180 pressure and temperature sensor
 
 The Pi B Rev 2 has pinout (which can be verified with the pinout command line tool)
+```
++------------------| |--| |------+
+| ooooooooooooo P1 |C|  |A|      |
+| 1oooooooooooo    +-+  +-+      |
+|    1ooo                        |
+| P5 oooo        +---+          +====
+|                |SoC|          | USB
+|   |D| Pi Model +---+          +====
+|   |S| B  V2.0                  |
+|   |I|                  |C|+======
+|                        |S||   Net
+|                        |I|+======
+=pwr             |HDMI|          |
++----------------|    |----------+
 
+P1:
+             3V3  (1) (2)  5V    
+ GPIO2 (SDA0 I2C) (3) (4)  5V    
+ GPIO3 (SCL0 I2C) (5) (6)  GND   
+           GPIO4  (7) (8)  GPIO14 (TX UART)
+             GND  (9) (10) GPIO15 (RX UART)
+          GPIO17 (11) (12) GPIO18
+          GPIO27 (13) (14) GND   
+          GPIO22 (15) (16) GPIO23
+             3V3 (17) (18) GPIO24
+          GPIO10 (19) (20) GND   
+           GPIO9 (21) (22) GPIO25
+          GPIO11 (23) (24) GPIO8 
+             GND (25) (26) GPIO7 
+
+P5:
+               5V (1) (2) 3V3   
+           GPIO28 (3) (4) GPIO29
+           GPIO30 (5) (6) GPIO31
+              GND (7) (8) GND   
+
+```
