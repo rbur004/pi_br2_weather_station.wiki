@@ -6,7 +6,7 @@ Looking at the internal workings of the components
 * The rain gauge is another magnet and reed switch, with a tipping bucket. The reed is either on or off (unlike the other WS-2300 rain gauge I have, where the reed is on momentarily, as the tipping bucket passes the mid point)
 * The barometer sensor has failed, but the temperature and humidity sensors still work. I will use a BMP180 pressure and temperature sensor
 
-  <img src="https://github.com/rbur004/pi_br2_weather_station/blob/main/doc/BMP180.png" size="50%">
+  <img src="https://github.com/rbur004/pi_br2_weather_station/blob/main/doc/BMP180.png" width="50%">
 
 The Pi B Rev 2 has pinout (output from the pinout command line tool)
 ```
